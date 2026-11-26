@@ -33,6 +33,24 @@ body { margin: 0; background: #f6f8fb; color: #1f2937; }
 .link { border: none; background: none; color: var(--brand); cursor: pointer; padding: 0; }
 .page-foot { display: flex; justify-content: space-between; margin-top: 8px; font-size: 12px; color: var(--muted); }
 .error-text { color: #b42318; }
+.info-text { color: #1f6feb; }
+/* 质量闸回执与装载窗口待办 */
+.receipt-badge { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 10px; font-size: 11px; background: #fef3c7; color: #92400e; white-space: nowrap; }
+.closed-text { color: var(--muted); font-size: 12px; }
+.todo-panel { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin-bottom: 12px; }
+.todo-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.todo-head h3 { margin: 0; font-size: 14px; }
+.todo-empty { color: var(--muted); font-size: 12px; margin: 0; }
+.todo-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.todo-item { display: flex; gap: 10px; align-items: center; font-size: 13px; padding: 6px 8px; background: #f8fafc; border-radius: 6px; }
+.todo-item em { color: #92400e; font-style: normal; font-size: 12px; }
+.readiness-panel { margin-top: 10px; padding: 10px 12px; border-radius: 6px; background: #f8fafc; border: 1px solid var(--border); }
+.readiness-panel p { margin: 4px 0 0; font-size: 12px; color: var(--muted); }
+.ok-text { color: #15803d; }
+.warn-text { color: #b45309; }
+.check-option { display: flex; align-items: center; gap: 6px; }
+.check-option input { width: auto; }
+.check-option span { margin: 0; }
 .modal-backdrop { position: fixed; inset: 0; background: rgb(15 23 42 / 35%); display: grid; place-items: center; padding: 20px; z-index: 20; }
 .modal { width: min(560px, 100%); max-height: 90vh; overflow: auto; background: #fff; border-radius: 12px; padding: 20px; box-shadow: 0 20px 50px rgb(15 23 42 / 20%); }
 .create-field { display: block; margin-bottom: 10px; }
